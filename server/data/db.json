@@ -1,0 +1,23 @@
+{
+  "products": [
+    {
+      "id": "3b02499f-5caa-4702-8173-443b9d5c92bd",
+      "name": "Test Item",
+      "cost": 5,
+      "price": 10,
+      "quantity": 3,
+      "category": "Test",
+      "createdAt": "2025-11-06T19:45:07.355Z",
+      "updatedAt": "2025-11-06T19:45:07.355Z",
+      "ownerUid": null
+    }
+  ],
+  "customers": [],
+  "vendors": [],
+  "transactions": [],
+  "meta": {
+    "createdAt": "2025-11-06T19:45:06.665Z",
+    "updatedAt": "2025-11-06T19:45:07.355Z",
+    "version": 1
+  }
+}
